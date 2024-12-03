@@ -1,5 +1,7 @@
 import sys
 
+import utils.transport
+import utils.session
 def generateDocsURL(file_path):
   path_parts = file_path.split("/")
   url = ""
